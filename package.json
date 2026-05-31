@@ -1,0 +1,12 @@
+{
+  "name": "text-formatter",
+  "version": "1.0.0",
+  "description": "Utility library for text formatting and manipulation",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["text", "formatter", "utility", "string"],
+  "author": "Qyburn AI",
+  "license": "MIT"
+}
